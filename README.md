@@ -1,24 +1,18 @@
-# uniSave — releases públicas
+# uniSave — releases públicas (cliente Android)
 
-Repositorio **solo de distribución** de [uniSave](https://github.com/davidadrianrg/unisave): el código fuente (hub, motor y app) es privado y vive en otro repositorio.
+Repositorio **solo de distribución** del cliente Android de [uniSave](https://github.com/davidadrianrg/unisave): el código fuente (hub, motor y app) es privado y vive en otro repositorio.
 
-Aquí se publican las releases con los binarios para clientes:
+Aquí se publica la release del cliente:
 
 - **Android**: `unisave-<version>-release.apk` (firmado, mismo certificado entre versiones)
-- **Hub / motor (CLI)**: `unisave-<version>-<os>-<arch>` para Linux, macOS y Windows
-- `SHA256SUMS` con el hash de cada fichero
+- `SHA256SUMS` con el hash del APK
+
+Los binarios del hub/motor **no** se publican aquí; solo están en las releases del repositorio privado.
 
 ## Actualizaciones
 
 La app Android consulta las releases de este repositorio para ofrecer actualizaciones dentro de la propia app (Ajustes → Actualizaciones).
 
-## Instalación rápida (hub / motor)
+## Instalación
 
-```bash
-# Linux amd64 (sustituye por tu versión y plataforma)
-curl -LO https://github.com/davidadrianrg/unisave-releases/releases/download/<tag>/unisave-<version>-linux-amd64
-chmod +x unisave-<version>-linux-amd64
-./unisave-<version>-linux-amd64 version
-```
-
-Las releases son **pre-releases** mientras el proyecto está en desarrollo (`v0.4.x-pre.N`).
+Descarga el `unisave-<version>-release.apk` de la última release e instálalo en el dispositivo Android (permitir «instalar apps desconocidas» para el navegador o gestor de archivos que uses).
